@@ -1,1 +1,0 @@
-CadfaelBrew is a fork of the Linuxbrew/Homebrew package manager to help in the installation of software for the SuperNEMO Double Beta Decay search experiment. This Wiki provides additional documentation and guides for CadfaelBrew users and maintainers specific to its features.
